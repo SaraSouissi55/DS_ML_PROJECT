@@ -1,0 +1,97 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    padding: 40px;
+    border-radius: 20px;
+    width: 580px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+h1 { font-size: 28px; margin-bottom: 6px; }
+
+.subtitle {
+    font-size: 13px;
+    opacity: 0.7;
+    margin-bottom: 28px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    text-align: left;
+}
+
+.input-group { display: flex; flex-direction: column; gap: 5px; }
+
+label { font-size: 12px; opacity: 0.8; padding-left: 2px; }
+
+input, select {
+    padding: 11px 14px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 10px;
+    outline: none;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    font-size: 14px;
+    transition: border 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #00c6ff;
+    background: rgba(255,255,255,0.18);
+}
+
+input::placeholder { color: rgba(255,255,255,0.4); }
+
+select option { background: #1a2a3a; color: white; }
+
+button {
+    margin-top: 22px;
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+button:hover  { opacity: 0.9; transform: translateY(-1px); }
+button:active { transform: translateY(0); }
+
+.result {
+    margin-top: 22px;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.result.safe   { background: rgba(0,255,150,0.15); border: 1px solid rgba(0,255,150,0.3); }
+.result.danger { background: rgba(255,80,80,0.15);  border: 1px solid rgba(255,80,80,0.3);  }
